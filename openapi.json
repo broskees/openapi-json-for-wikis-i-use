@@ -8,7 +8,7 @@
     "servers": [
         {
             "url": "https://oldschool.runescape.wiki/w/rest.php/v1"
-        },
+        }
     ],
     "paths": {
         "/page/{title}/bare": {
